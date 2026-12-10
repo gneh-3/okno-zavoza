@@ -2,14 +2,14 @@
   "kind": "glofas",
   "pid": "ishim_ishim",
   "state": "ok",
-  "checked_at": "2026-12-09T17:13:02.723178+00:00",
-  "last_success_at": "2026-12-09T17:13:02.723178+00:00",
+  "checked_at": "2026-12-10T18:16:13.031441+00:00",
+  "last_success_at": "2026-12-10T18:16:13.031441+00:00",
   "result": {
     "state": "ok",
-    "fetched_at": "2026-12-09T17:13:02.716906+00:00",
-    "start": "2026-12-10",
-    "end": "2026-12-16",
+    "fetched_at": "2026-12-10T18:16:13.022754+00:00",
+    "start": "2026-12-11",
+    "end": "2026-12-17",
     "members": 50,
-    "version": "f4c080d3b42c703c9a207fe216bba2fafa1d9fea7a0a6aaf9d015bb4dbed12ff"
+    "version": "de34f77494048e1b13a51651f2454a7ac2aacfaceacf65d6b881afdcdd7c0925"
   }
 }
