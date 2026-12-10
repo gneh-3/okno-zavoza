@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "pid": "ural_orenburg",
+  "station": {
+    "geometry": {
+      "coordinates": [
+        55.1266,
+        51.7546
+      ],
+      "type": "Point"
+    },
+    "properties": {
+      "basin_code": "01",
+      "basin_name": null,
+      "bo_code": "12",
+      "bo_name": null,
+      "catchment_area_km2": 82300.0,
+      "has_discharge": true,
+      "name": "р.Урал - г.Оренбург",
+      "opened": "1926-11-01",
+      "post_code": "19063",
+      "subbasin_code": "00",
+      "subbasin_name": null,
+      "vhu_code": "12.01.00.008",
+      "vhu_name": null
+    },
+    "type": "Feature"
+  },
+  "checked_at": "2026-12-09T17:12:58.602957+00:00",
+  "last_success_at": null,
+  "records": [],
+  "sources": [
+    {
+      "source": "level_satellite",
+      "state": "no_data",
+      "records": 0,
+      "raw_sha256": "e53cf9d905712f499788d142f507a09022f709a289cb5ca8f15c66c532988ab2",
+      "url": "https://level-satellite.ru/api/series",
+      "request": {
+        "post_code": "19063",
+        "date_from": "2026-10-25",
+        "date_to": "2026-12-09"
+      }
+    }
+  ]
+}
