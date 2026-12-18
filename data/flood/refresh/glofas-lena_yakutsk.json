@@ -2,14 +2,14 @@
   "kind": "glofas",
   "pid": "lena_yakutsk",
   "state": "ok",
-  "checked_at": "2026-12-17T10:19:14.391094+00:00",
-  "last_success_at": "2026-12-17T10:19:14.391094+00:00",
+  "checked_at": "2026-12-18T09:04:47.635140+00:00",
+  "last_success_at": "2026-12-18T09:04:47.635140+00:00",
   "result": {
     "state": "ok",
-    "fetched_at": "2026-12-17T10:19:14.383070+00:00",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
+    "fetched_at": "2026-12-18T09:04:47.624730+00:00",
+    "start": "2026-12-19",
+    "end": "2026-12-25",
     "members": 50,
-    "version": "5416388904bf30e234e48008280f0f4aedd36d1cdb28567af8807f3f7c06a90f"
+    "version": "7b00ef3f878b8dc0d84bcb160547a5050dd75dddabadb3f2a9121da209267078"
   }
 }
