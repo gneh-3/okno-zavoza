@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T09:32:23.206628+00:00",
-  "last_success_at": "2026-12-20T09:32:23.206628+00:00",
+  "checked_at": "2026-12-21T11:10:06.248122+00:00",
+  "last_success_at": "2026-12-21T11:10:06.248122+00:00",
   "observations": [
     {
       "id": "00797c367adcabc771e930c8",
@@ -193,12 +193,12 @@
       "observed_at": "2026-12-13T23:00:00+00:00",
       "first_seen_at": "2026-12-14T18:42:45.686303+00:00",
       "available_at": "2026-12-14T18:42:45.686303+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "b76032adf8110e3219e2f41ea523139e2db96dc18fbe8f33b61def07182dba68",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "c5e013909c6ee2b438f2d751ba6d0d8a41b858f179829806f538ed487227c436",
       "note": ""
     },
     {
@@ -412,7 +412,7 @@
       "observed_at": "2022-12-29T00:00:00+00:00",
       "first_seen_at": "2026-11-12T21:51:16.561936+00:00",
       "available_at": "2026-11-12T21:51:16.561936+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "yakutia_bulletin",
@@ -435,11 +435,11 @@
       "observed_at": "2026-12-14T20:00:00+00:00",
       "first_seen_at": "2026-12-15T23:39:57.862732+00:00",
       "available_at": "2026-12-15T23:39:57.862732+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-20+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-21+00%3A00&time_offset=0",
       "raw_sha256": "ba85dd8536407b43aff7b5e43c36cacde8db0b59debda49615c279170946a323",
       "note": "Координаты источника отличаются от каталога на 26.2 км."
     },
@@ -973,12 +973,12 @@
       "observed_at": "2026-12-15T23:00:00+00:00",
       "first_seen_at": "2026-12-16T14:16:53.722997+00:00",
       "available_at": "2026-12-16T14:16:53.722997+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "b76032adf8110e3219e2f41ea523139e2db96dc18fbe8f33b61def07182dba68",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "c5e013909c6ee2b438f2d751ba6d0d8a41b858f179829806f538ed487227c436",
       "note": ""
     },
     {
@@ -993,12 +993,12 @@
       "observed_at": "2026-12-16T21:00:00+00:00",
       "first_seen_at": "2026-12-17T10:18:36.036546+00:00",
       "available_at": "2026-12-17T10:18:36.036546+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "c2f71b5cf0f83e1a1d1c181ea7413af873d48ff6495b9f181c9084d78f0bf25b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "4ca64d70fb48997b52d63d8dd89fb24f203a6374c6ac9ecfc77c4d9e4ad630fb",
       "note": ""
     },
     {
@@ -1212,12 +1212,12 @@
       "observed_at": "2026-12-15T21:00:00+00:00",
       "first_seen_at": "2026-12-16T14:16:53.722997+00:00",
       "available_at": "2026-12-16T14:16:53.722997+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "c2f71b5cf0f83e1a1d1c181ea7413af873d48ff6495b9f181c9084d78f0bf25b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "4ca64d70fb48997b52d63d8dd89fb24f203a6374c6ac9ecfc77c4d9e4ad630fb",
       "note": ""
     },
     {
@@ -2247,12 +2247,12 @@
       "observed_at": "2026-12-16T23:00:00+00:00",
       "first_seen_at": "2026-12-17T10:18:36.036546+00:00",
       "available_at": "2026-12-17T10:18:36.036546+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "b76032adf8110e3219e2f41ea523139e2db96dc18fbe8f33b61def07182dba68",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "c5e013909c6ee2b438f2d751ba6d0d8a41b858f179829806f538ed487227c436",
       "note": ""
     },
     {
@@ -3021,11 +3021,11 @@
       "observed_at": "2026-12-19T21:00:00+00:00",
       "first_seen_at": "2026-12-20T09:32:23.206628+00:00",
       "available_at": "2026-12-20T09:32:23.206628+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-20+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-21+00%3A00&time_offset=0",
       "raw_sha256": "4bef54249b891f735dde5376972197fc7f0cfcbdafa844aa3ef6cf185ca93a66",
       "note": ""
     },
@@ -3301,12 +3301,12 @@
       "observed_at": "2026-12-14T21:00:00+00:00",
       "first_seen_at": "2026-12-15T23:39:57.862732+00:00",
       "available_at": "2026-12-15T23:39:57.862732+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "c2f71b5cf0f83e1a1d1c181ea7413af873d48ff6495b9f181c9084d78f0bf25b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "4ca64d70fb48997b52d63d8dd89fb24f203a6374c6ac9ecfc77c4d9e4ad630fb",
       "note": ""
     },
     {
@@ -4198,12 +4198,12 @@
       "observed_at": "2026-12-17T21:00:00+00:00",
       "first_seen_at": "2026-12-18T09:03:45.067725+00:00",
       "available_at": "2026-12-18T09:03:45.067725+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "c2f71b5cf0f83e1a1d1c181ea7413af873d48ff6495b9f181c9084d78f0bf25b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "4ca64d70fb48997b52d63d8dd89fb24f203a6374c6ac9ecfc77c4d9e4ad630fb",
       "note": ""
     },
     {
@@ -4397,12 +4397,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-15T23:39:57.862732+00:00",
       "available_at": "2026-12-15T23:39:57.862732+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "reference_post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "006edce5efcc9c06f93541a9d99cb72d1ae55bd3f531db1b11773607e0062874",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "d69eaa2913d4458ad8522711e7215d867efce429710701ad704703b1093f466c",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -4457,11 +4457,11 @@
       "observed_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T23:39:57.862732+00:00",
       "available_at": "2026-12-15T23:39:57.862732+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-20+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-21+00%3A00&time_offset=0",
       "raw_sha256": "ba85dd8536407b43aff7b5e43c36cacde8db0b59debda49615c279170946a323",
       "note": ""
     },
@@ -4925,6 +4925,26 @@
       "note": ""
     },
     {
+      "id": "9e45e5f6ebd902688ccdf99c",
+      "point_id": "gauge_1805",
+      "region": "yakutia",
+      "station_code": 1805,
+      "station_name": "Черский",
+      "river": "Колыма",
+      "metric": "ice_cm",
+      "value": 78.0,
+      "observed_at": null,
+      "first_seen_at": "2026-12-21T11:10:06.248122+00:00",
+      "available_at": "2026-12-21T11:10:06.248122+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
+      "scope": "post",
+      "quality": "undated",
+      "source": "meteo_dv",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "57d471fdfd4e99f40868fdab2088804bf983301614c39f9c0d921bd1ccbe23cd",
+      "note": "Дата замера не указана источником; значение не используется как текущее."
+    },
+    {
       "id": "9f278f6415697d0bb06da3d7",
       "point_id": "gauge_1018",
       "region": "yakutia",
@@ -4956,11 +4976,11 @@
       "observed_at": "2026-12-14T21:00:00+00:00",
       "first_seen_at": "2026-12-15T23:39:57.862732+00:00",
       "available_at": "2026-12-15T23:39:57.862732+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-20+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-21+00%3A00&time_offset=0",
       "raw_sha256": "4bef54249b891f735dde5376972197fc7f0cfcbdafa844aa3ef6cf185ca93a66",
       "note": ""
     },
@@ -5062,6 +5082,26 @@
       "source": "meteo_dv",
       "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-11+00%3A00&time_offset=0",
       "raw_sha256": "039abd2928db0590047516901bfc50b0d56bca1cf904c337f99e4d1beb0ee3cb",
+      "note": ""
+    },
+    {
+      "id": "a09ee3014e040cc100c603db",
+      "point_id": "yakutsk_crossing",
+      "region": "yakutia",
+      "station_code": 3045,
+      "station_name": "Якутск",
+      "river": "Лена",
+      "metric": "water_level_cm",
+      "value": -54.0,
+      "observed_at": "2026-12-20T23:00:00+00:00",
+      "first_seen_at": "2026-12-21T11:10:06.248122+00:00",
+      "available_at": "2026-12-21T11:10:06.248122+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
+      "scope": "reference_post",
+      "quality": "measured",
+      "source": "meteo_dv",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "c5e013909c6ee2b438f2d751ba6d0d8a41b858f179829806f538ed487227c436",
       "note": ""
     },
     {
@@ -5291,11 +5331,11 @@
       "observed_at": "2026-12-19T20:00:00+00:00",
       "first_seen_at": "2026-12-20T09:32:23.206628+00:00",
       "available_at": "2026-12-20T09:32:23.206628+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-20+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-21+00%3A00&time_offset=0",
       "raw_sha256": "ba85dd8536407b43aff7b5e43c36cacde8db0b59debda49615c279170946a323",
       "note": "Координаты источника отличаются от каталога на 26.2 км."
     },
@@ -5371,12 +5411,12 @@
       "observed_at": "2026-12-14T23:00:00+00:00",
       "first_seen_at": "2026-12-15T23:39:57.862732+00:00",
       "available_at": "2026-12-15T23:39:57.862732+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "b76032adf8110e3219e2f41ea523139e2db96dc18fbe8f33b61def07182dba68",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "c5e013909c6ee2b438f2d751ba6d0d8a41b858f179829806f538ed487227c436",
       "note": ""
     },
     {
@@ -6126,12 +6166,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-20T09:32:23.206628+00:00",
       "available_at": "2026-12-20T09:32:23.206628+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1500&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "bb41877c177736e8879bf7d0dd43e702ddfe67f05375bc408368ce51bbb315d4",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1500&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "1cc9e7543f69efbd3495aef5554412a004057b3fb8307b58736e298e62db0aa0",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -6605,11 +6645,11 @@
       "observed_at": "2026-12-19T08:00:00+00:00",
       "first_seen_at": "2026-12-20T09:32:23.206628+00:00",
       "available_at": "2026-12-20T09:32:23.206628+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-20+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-21+00%3A00&time_offset=0",
       "raw_sha256": "ba85dd8536407b43aff7b5e43c36cacde8db0b59debda49615c279170946a323",
       "note": ""
     },
@@ -6625,12 +6665,12 @@
       "observed_at": "2026-12-17T23:00:00+00:00",
       "first_seen_at": "2026-12-18T09:03:45.067725+00:00",
       "available_at": "2026-12-18T09:03:45.067725+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "b76032adf8110e3219e2f41ea523139e2db96dc18fbe8f33b61def07182dba68",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "c5e013909c6ee2b438f2d751ba6d0d8a41b858f179829806f538ed487227c436",
       "note": ""
     },
     {
@@ -6724,12 +6764,12 @@
       "observed_at": "2026-12-13T21:00:00+00:00",
       "first_seen_at": "2026-12-14T18:42:45.686303+00:00",
       "available_at": "2026-12-14T18:42:45.686303+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-20+00%3A00&time_offset=0",
-      "raw_sha256": "c2f71b5cf0f83e1a1d1c181ea7413af873d48ff6495b9f181c9084d78f0bf25b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "4ca64d70fb48997b52d63d8dd89fb24f203a6374c6ac9ecfc77c4d9e4ad630fb",
       "note": ""
     },
     {
@@ -6864,7 +6904,7 @@
       "observed_at": "2022-12-29T00:00:00+00:00",
       "first_seen_at": "2026-11-12T21:51:16.561936+00:00",
       "available_at": "2026-11-12T21:51:16.561936+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "yakutia_bulletin",
@@ -6947,7 +6987,7 @@
       "observed_at": "2022-12-29T00:00:00+00:00",
       "first_seen_at": "2026-11-12T21:51:16.561936+00:00",
       "available_at": "2026-11-12T21:51:16.561936+00:00",
-      "fetched_at": "2026-12-20T09:32:23.206628+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "yakutia_bulletin",
@@ -7677,6 +7717,26 @@
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
+      "id": "fd85b01c1ea3770a35a07c5c",
+      "point_id": "gauge_1805",
+      "region": "yakutia",
+      "station_code": 1805,
+      "station_name": "Черский",
+      "river": "Колыма",
+      "metric": "water_level_cm",
+      "value": 44.0,
+      "observed_at": "2026-12-20T21:00:00+00:00",
+      "first_seen_at": "2026-12-21T11:10:06.248122+00:00",
+      "available_at": "2026-12-21T11:10:06.248122+00:00",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00",
+      "scope": "post",
+      "quality": "measured",
+      "source": "meteo_dv",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "4ca64d70fb48997b52d63d8dd89fb24f203a6374c6ac9ecfc77c4d9e4ad630fb",
+      "note": ""
+    },
+    {
       "id": "fe528783879ddea1b4feee80",
       "point_id": "yakutsk_crossing",
       "region": "yakutia",
@@ -8175,6 +8235,17 @@
       "point_ids": [
         "gauge_1801"
       ]
+    },
+    {
+      "id": "0748b6662dbe241947182d14",
+      "region": "irkutsk",
+      "title": "Гидрологическая обстановка на реках Иркутской области по спутниковым данным за 14-20 декабря 2026 г.",
+      "text": "Гидрологическая обстановка на реках Иркутской области по спутниковым данным за 14-20 декабря 2026 г. 20.12.2026 По данным спутникового мониторинга на реках Иркутской области наблюдается ледостав, местами ледостав с полыньями, в нижних бьефах ГЭС Ангарского каскада продолжаются процессы ледообразования. 18 декабря кромки льда на Ангаре были зафиксированы: – на Иркутском водохранилище – в 19 км выше г. Иркутска, длина полыньи составила 35 км; – в нижнем бьефе Иркутской ГЭС – в 22 км выше г. Свирск, длина полыньи – 120 км; – в нижнем бьефе Братской ГЭС – в 36 км ниже г. Братск, длина полыньи – 43 км; – в нижнем бьефе Усть-Илимской ГЭС – в 14 км выше урочища Кеуль, длина полыньи – 40 км. Толщина льда на реках области по состоянию на 20 декабря составляет 18-64 см: на р. Белая в р.п. Мишелёвка, р. Ока в с. Усть‑Када, р. Ия в г. Тулуне, р. Уда в г. Нижнеудинске, р. Бирюса в п. Соляная, р. Лена на участке Орлинга – Усть‑Кут – преимущественно выше нормы на 5-20 см, на реках Киренга, Нижняя Тунгуска, р. Ия в п. Аршан, р. Китой в п. Раздолье, р. Белая в с. Инга, р. Ока в с. Ухтуй, р. Лена в р.п. Жигалово, с. Подымахино и г. Киренск – около нормы, на остальных реках области – ниже нормы на 7-35 см. Использованы материалы: ФГБУ «Иркутское УГМС» .",
+      "published_at": "2026-12-20T23:59:59+00:00",
+      "source_url": "https://www.rcpod.ru/news/2320/",
+      "raw_sha256": "47a0f51e6e7744fab8fd0f55685bb3d2f064a8fbd1e3f240579b0db3d7320401",
+      "scope": "river_reach",
+      "point_ids": []
     },
     {
       "id": "077cbd54ea65a4082f8059a4",
@@ -10230,7 +10301,7 @@
       "text": "Гидрологическая обстановка на реках и водохранилищах Иркутской области по спутниковым данным за 7-11 декабря 2026 г. 11.12.2026 По данным спутникового мониторинга на реках Иркутской области наблюдается ледостав, в нижних бьефах ГЭС Ангарского каскада продолжаются процессы ледообразования. 11 декабря кромки льда на Ангаре были зафиксированы: – на Иркутском водохранилище – в 4 км ниже д. Бурдаковка, длина полыньи составила 35 км; – в нижнем бьефе Иркутской ГЭС – в 13 км ниже г. Усолье-Сибирское, длина полыньи – 108 км; – в нижнем бьефе Братской ГЭС – в 35 км ниже г. Братск, длина полыньи – 42 км; – в нижнем бьефе Усть-Илимской ГЭС – в 14 км выше урочища Кеуль, длина полыньи – 40 км. Толщина льда на реках области по состоянию на 10 декабря составила 16-53 см. На участке Лены р.п. Жигалово – с. Подымахино толщина льда преимущественно выше нормы на 5-16 см, на реках Иркут, Белая, Уда, Киренга, Нижняя Тунгуска, р. Ия в городе Тулуне, в верхнем течении р. Бирюса – около нормы, на остальных реках области – ниже нормы на 5-18 см. К концу первой декады декабря толщина льда на Братском водохранилище у с. Тангуй и п. Балаганск составила 34-35 см, на Усть-Илимском водохранилище у п. Игирма и п. Брусничный – 24-25 см, на остальных гидрологических постах водохранилищ фиксируется тонкий лед. На участке Братского водохранилища п. Карда – п. Прибойный остается участок открытой воды. Использованы материалы: ФГБУ «Иркутское УГМС» .",
       "published_at": "2026-12-11T23:59:59+00:00",
       "source_url": "https://www.rcpod.ru/news/2310/",
-      "raw_sha256": "c6b243f372885893a985cf1d8704861510cb9ec6c897e62651d53ec554f29b34",
+      "raw_sha256": "11036e8f9e3268fa92a0545d237ebd2c7e931aabc12c4cbd64fb287b6a653112",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -11613,7 +11684,7 @@
       "text": "Гидрологическая обстановка на реках и водохранилищах Красноярского края по спутниковым данным за 5-7 декабря 2026 г. 07.12.2026 По данным спутникового мониторинга на территории Красноярского края сохраняется спокойная гидрологическая обстановка, на крупных реках продолжаются процессы ледообразования. 7 декабря на Енисее при установлении ледостава в районе д. Подкаменная Тунгуска уровень воды повысился на 179 см. Кромка льда на Енисее, в нижнем бьефе Красноярской ГЭС, 5 декабря находилась в 8 км выше д. Бахта. 6 декабря кромка льда продвинулась на 61 км вверх по течению и была зафиксирована в 69 км выше д. Бахта. 7 декабря кромка занимает положение в 15 км ниже д. Подкаменная Тунгуска. На участке Енисея д. Подкаменная Тунгуска – с. Ворогово наблюдаются забереги и густой ледоход, на участке г. Енисейск – с. Ярцево – забереги и густой шугоход, в районе пгт. Стрелка и с. Казачинское – забереги. На участке Ангары с. Рыбное – д. Татарка отмечаются забереги и шугоход различной интенсивности, на участке с. Богучаны – п. Орджоникидзе – забереги, густой ледоход, выше пгт. Мотыгино наблюдается ледостав протяженностью 23 км. На реке Чулым у пгт. Балахта наблюдается ледяной покров, на р. Туба у с. Курагино – забереги и густая шуга. На Богучанском водохранилище преимущественно установился ледостав, остается открытым небольшой участок воды в районе Богучанской ГЭС. На Красноярском водохранилище продолжаются зимние процессы становления льда. Использованы материалы: ФГБУ «Среднесибирское УГМС» .",
       "published_at": "2026-12-07T23:59:59+00:00",
       "source_url": "https://www.rcpod.ru/news/2304/",
-      "raw_sha256": "542eebf34f07cccf6f6ca3624339d0c67a4c060b0f8714553738fa8e3aef4b6e",
+      "raw_sha256": "2a0476bfceb2eed195048e109db6614fa1b3c2c764994bac5b43b8e13b0b2cbf",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -11663,7 +11734,7 @@
       "text": "Гидрологическая обстановка на реках Красноярского края по спутниковым данным за 28 ноября-3 декабря 2026 г. 03.12.2026 По данным спутникового мониторинга в Красноярском крае сохраняется стабильная гидрологическая обстановка, на реках продолжаются процессы ледообразования. 30 ноября кромка льда на Енисее, в нижнем бьефе Красноярской ГЭС, находилась в 25 км выше с. Верещагино, за сутки сместилась на 34 км вверх по течению и 1 декабря зафиксирована в 59 км выше с. Верещагино. 3 декабря кромка занимает положение в 28 км ниже с. Верхнеимбатск. На участке Енисея д. Подкаменная Тунгуска – с. Верхнеимбатск наблюдаются забереги и густой ледоход, в районе с. Ворогово – густой ледоход, на участке г. Енисейск – с. Ярцево – забереги и шуга различной интенсивности. На участке Ангары п. Манзя – д. Татарка отмечаются забереги и шугоход различной интенсивности, в районе с. Богучаны – средняя шуга. Использованы материалы: ФГБУ «Среднесибирское УГМС» .",
       "published_at": "2026-12-03T23:59:59+00:00",
       "source_url": "https://www.rcpod.ru/news/2300/",
-      "raw_sha256": "1c98d7d04fbec3e0f97c216dc763098e73b83a00db9947dbb93b4ca51fce0b27",
+      "raw_sha256": "e8e3805746935833b527a7cb06511441c0cce266cb1179134807ba102c344f27",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -22025,6 +22096,11 @@
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "ba85dd8536407b43aff7b5e43c36cacde8db0b59debda49615c279170946a323",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1504&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "6929ae812f6817dee1c0fbe8a7fea8baae5e335e6f86c8619cb9b27da9d57fbb",
       "fetched_at": "2026-11-12T20:55:38.255076+00:00"
@@ -22253,6 +22329,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-20+00%3A00&time_offset=0",
       "raw_sha256": "4bef54249b891f735dde5376972197fc7f0cfcbdafa844aa3ef6cf185ca93a66",
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "4bef54249b891f735dde5376972197fc7f0cfcbdafa844aa3ef6cf185ca93a66",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -22615,6 +22696,11 @@
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "4ca64d70fb48997b52d63d8dd89fb24f203a6374c6ac9ecfc77c4d9e4ad630fb",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "2b4a821689871d896ed64f6c11b957da5e7f01aed903aa579b9c95898051fb33",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -22778,6 +22864,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-20+00%3A00&time_offset=0",
       "raw_sha256": "b76032adf8110e3219e2f41ea523139e2db96dc18fbe8f33b61def07182dba68",
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "c5e013909c6ee2b438f2d751ba6d0d8a41b858f179829806f538ed487227c436",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -23375,6 +23466,11 @@
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_info.php?regions=all&type=2&date_time_type=Last&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "6768ac3b628da54fa466fac3dfdc2b67db55f51ca190b3fcc4355c01c539ced6",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1018&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "87abfb12f7344aa3698de9cdb311f324b5a440cc4900f5610252b9491418bfb6",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -23655,6 +23751,11 @@
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1500&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "1cc9e7543f69efbd3495aef5554412a004057b3fb8307b58736e298e62db0aa0",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1504&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "92d16e34b1beb747af061f88ec0fc3b28015a7b1b9bdfcde319c65ae0f3ed6b4",
       "fetched_at": "2026-11-12T20:55:38.255076+00:00"
@@ -23883,6 +23984,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1566&date_loc=2026-12-20+00%3A00&time_offset=0",
       "raw_sha256": "be073e2b0d160070a2f2b991c110e66cfef593b1d567857b496d0c712df4adaf",
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1566&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "8b747ad63585fc43435d97f75f44b371de2f5f6c22ca6cc237a392a0b5bc3e37",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1801&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -24245,6 +24351,11 @@
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1805&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "57d471fdfd4e99f40868fdab2088804bf983301614c39f9c0d921bd1ccbe23cd",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "089b3335ad99baa365b2fc8f5a63f13e698b67389c3b54ed2eb3c1ace9eb200a",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -24408,6 +24519,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-12-20+00%3A00&time_offset=0",
       "raw_sha256": "006edce5efcc9c06f93541a9d99cb72d1ae55bd3f531db1b11773607e0062874",
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-12-21+00%3A00&time_offset=0",
+      "raw_sha256": "d69eaa2913d4458ad8522711e7215d867efce429710701ad704703b1093f466c",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3219&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -26781,6 +26897,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/",
+      "raw_sha256": "dfcab1fb8a7875a1ac08d0ccfd718dd22c9af5914051f460f7f8d03ec585a593",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/",
       "raw_sha256": "ead91332f53cefa8ffdcd94c24f9e69ac277c25f3aa18551a42a5ed44409a1ac",
       "fetched_at": "2026-12-05T12:34:54.216794+00:00"
     },
@@ -28390,6 +28511,11 @@
       "fetched_at": "2026-12-19T10:02:59.287334+00:00"
     },
     {
+      "url": "https://www.rcpod.ru/news/2300/",
+      "raw_sha256": "e8e3805746935833b527a7cb06511441c0cce266cb1179134807ba102c344f27",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
       "url": "https://www.rcpod.ru/news/2302/",
       "raw_sha256": "1575a6bcb3372b79d7fa019c1ac9d2a63aae7115528f86aaf8a871c207f5c765",
       "fetched_at": "2026-12-09T17:12:20.125783+00:00"
@@ -28461,8 +28587,18 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2302/",
+      "raw_sha256": "f0325f433190b8f939591c08b3ba5651cfc2921727aba578563e69b53cf8bb2e",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2302/",
       "raw_sha256": "f2779716c5b6b70da38976d640f8d2aa9408a6ee3494aa89a584fc07b2e2f40a",
       "fetched_at": "2026-12-10T18:15:31.675720+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2304/",
+      "raw_sha256": "2a0476bfceb2eed195048e109db6614fa1b3c2c764994bac5b43b8e13b0b2cbf",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
     },
     {
       "url": "https://www.rcpod.ru/news/2304/",
@@ -28571,6 +28707,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2305/",
+      "raw_sha256": "61aaa014413c3c692e124ae19cd64d0b8089f15b56bf9faa39c1ac1caf0d4f1b",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2305/",
       "raw_sha256": "841d0c24e3fc11fdd511b15969743760f2bcba65591851dc5596d6bb80c02ece",
       "fetched_at": "2026-12-14T18:42:45.686303+00:00"
     },
@@ -28626,6 +28767,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2307/",
+      "raw_sha256": "836e86cdf748754fcc6cef6a2db0d0d54e5736050ec9506d8fa84f101da14966",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2307/",
       "raw_sha256": "edbc2204c65b329b2b50eda21ea01131a77dc023b88a05a380c1f45e75f48512",
       "fetched_at": "2026-12-10T18:15:31.675720+00:00"
     },
@@ -28653,6 +28799,11 @@
       "url": "https://www.rcpod.ru/news/2308/",
       "raw_sha256": "16cae17d6842f8a80f213d01df054cdbc92f4c426f20e556ec6258202b845550",
       "fetched_at": "2026-12-11T20:07:47.336687+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2308/",
+      "raw_sha256": "278a9accaceac158cce3b87bb9d6560dd7fbf5e2189ea4bd84d2e0bd7ba4576e",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
     },
     {
       "url": "https://www.rcpod.ru/news/2308/",
@@ -28701,6 +28852,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2310/",
+      "raw_sha256": "11036e8f9e3268fa92a0545d237ebd2c7e931aabc12c4cbd64fb287b6a653112",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2310/",
       "raw_sha256": "31e7ebc5a7b77ab50f7ae767435cc61db81e12081b77acea6081d172d9425719",
       "fetched_at": "2026-12-14T18:42:45.686303+00:00"
     },
@@ -28746,6 +28902,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2312/",
+      "raw_sha256": "8f25953024227d7b511f59a56163c73bd0a4ffbf1aea64599cb0ecfca8406c39",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2312/",
       "raw_sha256": "a5aea4a098f48cc7a5b46faa40494451501eb9c5b38cae235dd7d87c9c497d14",
       "fetched_at": "2026-12-15T23:39:57.862732+00:00"
     },
@@ -28776,6 +28937,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2316/",
+      "raw_sha256": "93c2187d949ecd261fc914d84e8860a7bbd843a754246cc9cf33df1b2e12034a",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2316/",
       "raw_sha256": "d2adb4c17daa58fc681bfaee886fb63c0112118632f5a6c29a98615c3ed49995",
       "fetched_at": "2026-12-18T09:03:45.067725+00:00"
     },
@@ -28786,8 +28952,18 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2317/",
+      "raw_sha256": "034918e91b4347322df6be57d5b230105ce18b6b25c6bb3928f1067e7dbca338",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2317/",
       "raw_sha256": "31ade4c9f39fe44cb0965ef1b7b808ab7afe0d109916c6cf496e96c9dae35ac5",
       "fetched_at": "2026-12-20T09:32:23.206628+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2320/",
+      "raw_sha256": "47a0f51e6e7744fab8fd0f55685bb3d2f064a8fbd1e3f240579b0db3d7320401",
+      "fetched_at": "2026-12-21T11:10:06.248122+00:00"
     },
     {
       "url": "https://www.rcpod.ru/news/?PAGEN_1=2",
@@ -34059,7 +34235,7 @@
     {
       "source": "meteo_dv",
       "status": "ok",
-      "checked_at": "2026-12-20T09:32:23.206628+00:00",
+      "checked_at": "2026-12-21T11:10:06.248122+00:00",
       "url": "https://meteo-dv.ru/hydro_dfo/",
       "matched_posts": 4
     },
@@ -34085,13 +34261,13 @@
       "source": "www.rcpod.ru",
       "status": "ok",
       "url": "https://www.rcpod.ru/news/",
-      "checked_at": "2026-12-20T09:32:23.206628+00:00"
+      "checked_at": "2026-12-21T11:10:06.248122+00:00"
     },
     {
       "source": "www.sevmeteo.ru",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.sevmeteo.ru/weather/gidro/",
-      "checked_at": "2026-12-20T09:32:23.206628+00:00"
+      "error": "HTTPSConnectionPool(host='www.sevmeteo.ru', port=443): Read timed out. (read timeout=6)"
     }
   ],
   "policies": {
