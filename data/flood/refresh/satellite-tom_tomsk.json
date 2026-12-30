@@ -2,7 +2,7 @@
   "kind": "satellite",
   "pid": "tom_tomsk",
   "state": "error",
-  "checked_at": "2026-12-29T10:22:08.130867+00:00",
+  "checked_at": "2026-12-30T11:43:23.953623+00:00",
   "last_success_at": "2026-12-14T18:49:22.772321+00:00",
   "result": {
     "state": "ok",
