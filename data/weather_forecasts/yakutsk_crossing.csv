@@ -629,3 +629,9 @@ yakutsk_crossing,2026-12-31T00:00:00,2027-01-03T00:00:00,-42.61666666666667,gfs_
 yakutsk_crossing,2026-12-31T00:00:00,2027-01-04T00:00:00,-41.104166666666664,gfs_seamless,2026-12-30T00:00:00,5,2026-12-31T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
 yakutsk_crossing,2026-12-31T00:00:00,2027-01-05T00:00:00,-35.2875,gfs_seamless,2026-12-30T00:00:00,6,2026-12-31T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
 yakutsk_crossing,2026-12-31T00:00:00,2027-01-06T00:00:00,-35.479166666666664,gfs_seamless,2026-12-30T00:00:00,7,2026-12-31T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
+yakutsk_crossing,2027-01-01T00:00:00,2027-01-02T00:00:00,-48.46666666666666,gfs_seamless,2026-12-31T00:00:00,2,2027-01-01T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
+yakutsk_crossing,2027-01-01T00:00:00,2027-01-03T00:00:00,-48.65416666666666,gfs_seamless,2026-12-31T00:00:00,3,2027-01-01T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
+yakutsk_crossing,2027-01-01T00:00:00,2027-01-04T00:00:00,-46.75,gfs_seamless,2026-12-31T00:00:00,4,2027-01-01T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
+yakutsk_crossing,2027-01-01T00:00:00,2027-01-05T00:00:00,-33.68333333333333,gfs_seamless,2026-12-31T00:00:00,5,2027-01-01T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
+yakutsk_crossing,2027-01-01T00:00:00,2027-01-06T00:00:00,-29.362499999999997,gfs_seamless,2026-12-31T00:00:00,6,2027-01-01T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
+yakutsk_crossing,2027-01-01T00:00:00,2027-01-07T00:00:00,-34.520833333333336,gfs_seamless,2026-12-31T00:00:00,7,2027-01-01T06:00:00+0000,https://previous-runs-api.open-meteo.com/v1/forecast
