@@ -2,7 +2,7 @@
   "kind": "satellite",
   "pid": "ishim_ishim",
   "state": "error",
-  "checked_at": "2027-01-01T11:50:59.483172+00:00",
+  "checked_at": "2027-01-02T10:37:41.127498+00:00",
   "last_success_at": "2026-12-14T18:49:12.227533+00:00",
   "result": {
     "state": "ok",

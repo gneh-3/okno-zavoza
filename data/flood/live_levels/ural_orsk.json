@@ -26,7 +26,7 @@
     },
     "type": "Feature"
   },
-  "checked_at": "2027-01-01T11:45:04.429108+00:00",
+  "checked_at": "2027-01-02T10:26:20.904350+00:00",
   "last_success_at": null,
   "records": [],
   "sources": [
@@ -34,12 +34,12 @@
       "source": "level_satellite",
       "state": "no_data",
       "records": 0,
-      "raw_sha256": "600ed69a3da3e6f9472f12152e19e708b5c25284d658a753873afd206d7d7b98",
+      "raw_sha256": "23ab9db4720c977f455d6e49220e1676a2dd557d7e7fb5bcd601dadb8cd5ae1d",
       "url": "https://level-satellite.ru/api/series",
       "request": {
         "post_code": "19054",
-        "date_from": "2026-11-17",
-        "date_to": "2027-01-01"
+        "date_from": "2026-11-18",
+        "date_to": "2027-01-02"
       }
     }
   ]
